@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grypx — Privacy Policy | Informativa sulla Privacy</title>
+  <meta name="description" content="Official Privacy Policy for Grypx - Gym & Nutrition. 100% Offline Android fitness & nutrition tracker with local SQLite storage and zero data collection." />
+  <style>
+    :root {
+      --bg: #0A0A0A;
+      --surface: #121417;
+      --surface-elevated: #181C20;
+      --border: #232A31;
+      --neon: #00FF66;
+      --neon-dim: rgba(0, 255, 102, 0.12);
+      --neon-border: rgba(0, 255, 102, 0.35);
+      --text: #E2E8F0;
+      --text-bright: #FFFFFF;
+      --text-muted: #94A3B8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      background-image:
+        radial-gradient(circle at 15% 0%, rgba(0, 255, 102, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 85% 100%, rgba(0, 255, 102, 0.05) 0%, transparent 45%);
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--neon-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 24px rgba(0, 255, 102, 0.18);
+    }
+
+    .brand-title {
+      font-size: 1.5rem;
+      font-weight: 900;
+      letter-spacing: 0.8px;
+      color: var(--text-bright);
+    }
+
+    .brand-title span {
+      color: var(--neon);
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--neon);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      color: var(--text-muted);
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--neon);
+      color: #0A0A0A;
+      box-shadow: 0 0 14px rgba(0, 255, 102, 0.35);
+    }
+
+    .hero-banner {
+      background: linear-gradient(145deg, var(--surface) 0%, var(--surface-elevated) 100%);
+      border: 1px solid var(--neon-border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--neon-dim);
+      border: 1px solid var(--neon-border);
+      color: var(--neon);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 900;
+      color: var(--text-bright);
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .updated {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .summary-card strong {
+      display: block;
+      color: var(--neon);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 6px;
+    }
+
+    .summary-card p {
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      margin-bottom: 18px;
+    }
+
+    section.card h2 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-bright);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    section.card h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: var(--neon);
+      border-radius: 2px;
+      box-shadow: 0 0 8px var(--neon);
+    }
+
+    section.card p {
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    section.card p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 10px;
+      display: grid;
+      gap: 9px;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 22px;
+      color: var(--text);
+    }
+
+    ul li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      top: 0;
+      color: var(--neon);
+      font-weight: 900;
+    }
+
+    code {
+      background: #0A0A0A;
+      border: 1px solid var(--border);
+      color: var(--neon);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.86em;
+    }
+
+    .lang-section.hidden {
+      display: none;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    footer a {
+      color: var(--neon);
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.5rem; }
+      .hero-banner, section.card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo-box" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+            <path d="M16 48L48 16" stroke="#00FF66" stroke-width="7" stroke-linecap="round"/>
+            <path d="M17 17L47 47" stroke="#00FF66" stroke-width="5.5" stroke-linecap="round"/>
+            <rect x="9" y="19" width="14" height="5" rx="2" transform="rotate(-45 9 19)" fill="#00FF66"/>
+            <rect x="41" y="51" width="14" height="5" rx="2" transform="rotate(-45 41 51)" fill="#00FF66"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">GRYP<span>X</span></div>
+          <div class="brand-sub">Gym &amp; Nutrition • 100% Offline</div>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="tablist" aria-label="Language selector">
+        <button id="btn-it" class="lang-btn active" onclick="setLang('it')" type="button">🇮🇹 Italiano</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')" type="button">🇬🇧 English</button>
+      </div>
+    </header>
+
+    <!-- ==================== ITALIANO ==================== -->
+    <main id="lang-it" class="lang-section">
+      <div class="hero-banner">
+        <div class="badge-row">
+          <span class="pill">● 100% Offline</span>
+          <span class="pill">Zero Account</span>
+          <span class="pill">SQLite Locale</span>
+          <span class="pill">Zero Tracciamento</span>
+        </div>
+        <h1>Informativa sulla Privacy di Grypx</h1>
+        <p class="updated">Ultimo aggiornamento: 1 Dicembre 2026 • Applicazione Android: <strong>Grypx - Gym &amp; Nutrition</strong></p>
+      </div>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <strong>Nessun Dato Raccolto</strong>
+          <p>Grypx non raccoglie, non trasmette e non archivia alcun dato personale su server esterni.</p>
+        </div>
+        <div class="summary-card">
+          <strong>100% Locale (SQLite)</strong>
+          <p>Schede, carichi, Ghost Log, peso corporeo e macro restano solo nella memoria del tuo telefono.</p>
+        </div>
+        <div class="summary-card">
+          <strong>Fotocamera OCR Locale</strong>
+          <p>Le etichette nutrizionali vengono lette sul dispositivo senza salvare né inviare alcuna foto.</p>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>1. Panoramica Generale e Filosofia "Privacy by Design"</h2>
+        <p><strong>Grypx - Gym &amp; Nutrition</strong> ("Grypx" o l'"Applicazione") è stata progettata fin dalle fondamenta secondo il principio <em>Offline-First</em> e <em>Privacy-First</em>. L'Applicazione funziona al <strong>100% offline</strong>, non richiede alcuna registrazione, non prevede la creazione di account utente e non dispone di server backend proprietari.</p>
+        <p>Lo sviluppatore non ha alcun accesso ai tuoi dati personali, biometrici, sportivi o nutrizionali.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Dati Memorizzati Esclusivamente in Locale sul Dispositivo</h2>
+        <p>Tutte le informazioni inserite dall'utente durante l'utilizzo dell'app vengono salvate unicamente all'interno del database locale <code>SQLite</code> nella memoria privata dell'applicazione sul tuo smartphone Android:</p>
+        <ul>
+          <li><strong>Allenamenti e Performance:</strong> schede personalizzate multi-giorno, esercizi, serie, ripetizioni, carichi sollevati (kg), RIR, record personali (PR) e storico <em>Ghost Log</em>.</li>
+          <li><strong>Nutrizione e Idratazione:</strong> diario alimentare giornaliero, grammi, calorie (kcal), macronutrienti (proteine, carboidrati, grassi), alimenti personalizzati e consumo d'acqua.</li>
+          <li><strong>Misure Corporee e Profilo:</strong> nome indicativo locale, sesso, altezza, registrazioni del peso corporeo con media mobile a 7 giorni, circonferenze corporee e stima della massa grassa.</li>
+          <li><strong>Coach AI Locale:</strong> suggerimenti di allenamento e analisi generati dal motore locale offline direttamente sul dispositivo.</li>
+        </ul>
+        <p>Questi dati <strong>non lasciano mai il tuo dispositivo</strong>, a meno che tu non scelga volontariamente di esportare un file di backup <code>.json</code> tramite la funzione manuale "Esporta Backup" presente nelle Impostazioni.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Permessi del Dispositivo (Fotocamera, Galleria e Notifiche)</h2>
+        <p>Grypx richiede esclusivamente i permessi tecnici strettamente necessari alle funzionalità attivate dall'utente:</p>
+        <ul>
+          <li><strong>Fotocamera (<code>android.permission.CAMERA</code>) e Immagini:</strong> utilizzati esclusivamente su richiesta esplicita dell'utente per la scansione OCR (riconoscimento ottico dei caratteri sul dispositivo) delle tabelle nutrizionali per 100g. L'elaborazione avviene interamente in locale: le immagini <strong>non vengono salvate su server, non vengono archiviate in cloud e non vengono trasmesse a terze parti</strong>.</li>
+          <li><strong>Notifiche Locali (<code>android.permission.POST_NOTIFICATIONS</code>):</strong> utilizzate solo se l'utente attiva volontariamente i promemoria locali (idratazione, pesata mattutina o giorni di allenamento). Le notifiche sono programmate localmente dal sistema operativo Android senza alcun servizio push esterno.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Assenza di Condivisione con Terze Parti, Analytics e Pubblicità</h2>
+        <p>In piena conformità con le norme del programma per gli sviluppatori di Google Play e con il Regolamento (UE) 2016/679 (GDPR):</p>
+        <ul>
+          <li>Grypx <strong>non integra SDK di tracciamento</strong>, profilazione o telemetria (nessun Google Analytics, Firebase Analytics, Meta SDK o crash reporter di terze parti).</li>
+          <li>Grypx <strong>non mostra annunci pubblicitari</strong> e non utilizza identificatori pubblicitari (Advertising ID).</li>
+          <li>Nessun dato personale o sensibile viene raccolto, venduto, ceduto o condiviso con terze parti.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Controllo dei Dati, Backup e Cancellazione</h2>
+        <p>Poiché tutti i dati risiedono esclusivamente sul tuo smartphone, hai il controllo totale e immediato su di essi in ogni momento:</p>
+        <ul>
+          <li>Puoi modificare o eliminare singoli allenamenti, pasti, pesate o misure direttamente dall'interfaccia dell'app.</li>
+          <li>Puoi esportare o ripristinare manualmente una copia locale del tuo database in formato <code>.json</code> dalla sezione <em>Impostazioni &amp; Backup</em>.</li>
+          <li>Cancellando i dati dell'app dalle Impostazioni di Android oppure disinstallando Grypx dal dispositivo, tutti i dati salvati localmente vengono eliminati in modo definitivo e irreversibile.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Privacy dei Minori</h2>
+        <p>Grypx non raccoglie informazioni personali da alcun utente, inclusi i minori di 13 anni (o dell'età minima prevista dalla legislazione locale applicabile).</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Modifiche alla Presente Informativa e Contatti</h2>
+        <p>Eventuali aggiornamenti futuri a questa Informativa sulla Privacy saranno pubblicati su questa pagina con l'indicazione della data di revisione aggiornata.</p>
+        <p>Per qualsiasi domanda o richiesta di chiarimento relativa alla privacy di Grypx, puoi contattare lo sviluppatore tramite i recapiti indicati nella scheda ufficiale dell'applicazione su <strong>Google Play Store</strong>.</p>
+      </section>
+    </main>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <main id="lang-en" class="lang-section hidden">
+      <div class="hero-banner">
+        <div class="badge-row">
+          <span class="pill">● 100% Offline</span>
+          <span class="pill">No Account Required</span>
+          <span class="pill">Local SQLite</span>
+          <span class="pill">Zero Tracking</span>
+        </div>
+        <h1>Grypx Privacy Policy</h1>
+        <p class="updated">Last updated: December 1, 2026 • Android Application: <strong>Grypx - Gym &amp; Nutrition</strong></p>
+      </div>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <strong>Zero Data Collected</strong>
+          <p>Grypx does not collect, transmit, or store any personal data on external servers.</p>
+        </div>
+        <div class="summary-card">
+          <strong>100% On-Device (SQLite)</strong>
+          <p>Workouts, lifted weights, Ghost Log, body weight, and macros stay strictly on your phone.</p>
+        </div>
+        <div class="summary-card">
+          <strong>Local OCR Camera</strong>
+          <p>Nutrition labels are scanned locally on-device without saving or uploading any images.</p>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>1. Overview &amp; "Privacy by Design" Architecture</h2>
+        <p><strong>Grypx - Gym &amp; Nutrition</strong> ("Grypx" or the "Application") is built from the ground up as a <strong>100% offline</strong> fitness and nutrition tracker. It requires no user registration, no login or account creation, and operates with zero proprietary cloud servers.</p>
+        <p>The developer cannot access, view, or retrieve any of your personal, health, workout, or nutrition records.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Data Stored Exclusively Locally on Your Device</h2>
+        <p>All data entered while using Grypx is stored solely inside a private local <code>SQLite</code> database on your Android device:</p>
+        <ul>
+          <li><strong>Workouts &amp; Strength Logs:</strong> custom multi-day workout plans, exercises, sets, reps, lifted weights (kg), RIR, personal records (PRs), and <em>Ghost Log</em> history.</li>
+          <li><strong>Nutrition &amp; Hydration:</strong> daily meal logs, food weights, calories (kcal), macronutrients (protein, carbohydrates, fat), custom food items, and daily water intake.</li>
+          <li><strong>Body Metrics &amp; Profile:</strong> local display name, sex, height, body weight entries with 7-day moving average, body circumferences, and estimated body fat percentage.</li>
+          <li><strong>Offline AI Coach:</strong> workout generation and training insights computed locally on your device.</li>
+        </ul>
+        <p>This information <strong>never leaves your device</strong> unless you explicitly choose to export a local <code>.json</code> backup file using the manual "Export Backup" feature in Settings.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Device Permissions (Camera, Media &amp; Local Notifications)</h2>
+        <p>Grypx requests only the minimum system permissions required for user-initiated features:</p>
+        <ul>
+          <li><strong>Camera (<code>android.permission.CAMERA</code>) &amp; Photo Picker:</strong> used strictly when you trigger the nutrition label OCR scanner to extract per-100g calorie and macro values on-device. Images are processed locally in memory and are <strong>never saved to external servers, uploaded to the cloud, or shared with third parties</strong>.</li>
+          <li><strong>Local Notifications (<code>android.permission.POST_NOTIFICATIONS</code>):</strong> used only if you voluntarily enable local reminders (hydration, morning weigh-in, or scheduled workout days). All reminders are scheduled locally on Android without any external push server.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. No Third-Party Data Sharing, Analytics, or Ads</h2>
+        <p>In full compliance with Google Play Developer Program Policies and the EU General Data Protection Regulation (GDPR):</p>
+        <ul>
+          <li>Grypx contains <strong>zero analytics, telemetry, or tracking SDKs</strong> (no Google Analytics, Firebase, Meta SDK, or third-party crash trackers).</li>
+          <li>Grypx displays <strong>zero advertisements</strong> and never accesses the Android Advertising ID.</li>
+          <li>No personal or sensitive user data is collected, sold, transferred, or shared with any third party.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Data Control, Local Backup &amp; Deletion</h2>
+        <p>Because 100% of your data resides on your own device, you retain complete control at all times:</p>
+        <ul>
+          <li>You can edit or delete individual workouts, sessions, meals, or body measurements directly inside the app.</li>
+          <li>You can export or restore a full <code>.json</code> backup file locally on your device via <em>Settings &amp; Backup</em>.</li>
+          <li>Clearing the application storage in Android Settings or uninstalling Grypx permanently and irreversibly deletes all locally stored data.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Children's Privacy</h2>
+        <p>Grypx does not collect personal data from anyone, including children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Changes to This Policy &amp; Contact</h2>
+        <p>Any future updates to this Privacy Policy will be published on this page with an updated revision date.</p>
+        <p>If you have any questions regarding this Privacy Policy, please contact the developer via the official developer contact details listed on the <strong>Google Play Store</strong> page for Grypx.</p>
+      </section>
+    </main>
+
+    <noscript>
+      <style>.lang-section.hidden { display: block !important; margin-top: 40px; }</style>
+    </noscript>
+
+    <footer>
+      <p>&copy; 2026 <strong>Grypx — Gym &amp; Nutrition</strong> • 100% Offline Local SQLite Architecture.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var itSec = document.getElementById('lang-it');
+      var enSec = document.getElementById('lang-en');
+      var btnIt = document.getElementById('btn-it');
+      var btnEn = document.getElementById('btn-en');
+      if (lang === 'en') {
+        itSec.classList.add('hidden');
+        enSec.classList.remove('hidden');
+        btnEn.classList.add('active');
+        btnIt.classList.remove('active');
+        document.documentElement.lang = 'en';
+      } else {
+        enSec.classList.add('hidden');
+        itSec.classList.remove('hidden');
+        btnIt.classList.add('active');
+        btnEn.classList.remove('active');
+        document.documentElement.lang = 'it';
+      }
+    }
+  </script>
+</body>
+</html>
